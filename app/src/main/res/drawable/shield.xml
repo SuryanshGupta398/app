@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Outer shield -->
+    <path
+        android:fillColor="#D93025"
+        android:pathData="M12,1.5 L3,5.2 v5.8 c0,5.0 3.6,9.3 9,10.5 c5.4,-1.2 9,-5.5 9,-10.5 V5.2 L12,1.5 z"/>
+
+    <!-- Inner darker border -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M12,3.0 L4.4,6.2 v4.3 c0,4.0 3.0,7.3 7.6,8.3 c4.6,-1.0 7.6,-4.3 7.6,-8.3 V6.2 L12,3.0 z"/>
+
+    <!-- Center plate (lighter) -->
+    <path
+        android:fillColor="#EF5350"
+        android:pathData="M12,4.2 L5.2,7.0 v3.8 c0,3.1 2.3,5.6 6.8,6.4 c4.5,-0.8 6.8,-3.3 6.8,-6.4 V7.0 L12,4.2 z"/>
+
+    <!-- ✔ filled check/tick — centered and slightly thick -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M8,12.2 L10.2,14.4 L15.0,9.6 L13.8,8.4 L10.2,12.0 L9.2,11.0 z"/>
+
+    <!-- White check/tick (stroke only) -->
+
+</vector>
